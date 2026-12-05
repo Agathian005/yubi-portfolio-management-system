@@ -3,7 +3,7 @@
 - **Problem:** 5 — Autonomous Portfolio Management System
 - **Candidate Name:** Agathian
 - **Institution & Roll Identifier:** 23BKT0137
-- **GitHub Repo:** https://github.com/Agathian005/yubi-autonomous-portfolio-management
+- **GitHub Repo:** https://github.com/Agathian005/yubi-portfolio-management-system
 - **Target Commit Hash:** 4a20b8751f9395f9a768f871ddda345a9a10c4b0
 
 ## 1. Problem Definition
