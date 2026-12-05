@@ -13,7 +13,7 @@ Manage 50 heterogeneous accounts autonomously for 504 trading days through regim
 Eleven deterministic agents share a synchronous typed bus; there is no LLM in the trade path.
 
 For the user:
-- `make run` simulates the sample book and logs an invariant report.
+- `docker run --rm autopilot-api:local bun run src/cli/run.ts --seed 42 --stress 1` runs the sample simulation and prints the invariant report.
 - The dashboard shows AUM, per-client mandates, holdings vs. limits, trades and every stopped order with its reason.
 - *Run a scenario* re-runs everything with any seed, stress level, generated book or adversary.
 
