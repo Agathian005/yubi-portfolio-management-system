@@ -4,7 +4,7 @@
 - **Candidate Name:** Agathian
 - **Institution & Roll Identifier:** 23BKT0137
 - **GitHub Repo:** https://github.com/Agathian005/yubi-autonomous-portfolio-management
-- **Target Commit Hash:** [FILL IN]
+- **Target Commit Hash:** 4a20b8751f9395f9a768f871ddda345a9a10c4b0
 
 ## 1. Problem Definition
 Manage 50 heterogeneous accounts autonomously for 504 trading days through regime shifts, crashes, halts, withdrawals and profile changes, with **zero compliance breaches and zero unsuitable trades**. The system must generalize to unseen books, markets and hostile agents.
