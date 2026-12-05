@@ -1,0 +1,5576 @@
+[
+  {
+    "id": "C001",
+    "label": "HNW Aggressive 001",
+    "age": 33,
+    "accountType": "TAXABLE",
+    "riskScore": 5,
+    "horizonYears": 12,
+    "sophisticated": true,
+    "initialCashCents": 104883100,
+    "drawdownTolerance": 0.3,
+    "exclusions": {
+      "tags": [
+        "crypto"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C002",
+    "label": "Pre-retiree 002",
+    "age": 64,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 7,
+    "sophisticated": false,
+    "initialCashCents": 31454500,
+    "drawdownTolerance": 0.12,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": [
+      {
+        "day": 162,
+        "type": "RISK_CHANGE",
+        "riskScore": 1,
+        "reason": "Retirement"
+      }
+    ]
+  },
+  {
+    "id": "C003",
+    "label": "Mid-career 003",
+    "age": 47,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 10,
+    "sophisticated": false,
+    "initialCashCents": 133585500,
+    "drawdownTolerance": 0.28,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 8,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 29,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 50,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 71,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 92,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 113,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 134,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 155,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 176,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 197,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 218,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 239,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 260,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 281,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 302,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 323,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 344,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 365,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 386,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 407,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 428,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 449,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 470,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 491,
+        "amountCents": 2603561,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C004",
+    "label": "Whale 004",
+    "age": 68,
+    "accountType": "RETIREMENT",
+    "riskScore": 3,
+    "horizonYears": 8,
+    "sophisticated": false,
+    "initialCashCents": 6500000000,
+    "drawdownTolerance": 0.12,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 3,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 24,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 45,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 66,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 87,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 108,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 129,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 150,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 171,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 192,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 213,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 234,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 255,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 276,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 297,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 318,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 339,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 360,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 381,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 402,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 423,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 444,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 465,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 486,
+        "amountCents": 589689,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C005",
+    "label": "Retiree 005",
+    "age": 74,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 2,
+    "sophisticated": false,
+    "initialCashCents": 79093100,
+    "drawdownTolerance": 0.14,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 14,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 35,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 56,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 77,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 98,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 119,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 140,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 161,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 182,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 203,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 224,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 245,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 266,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 287,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 308,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 329,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 350,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 371,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 392,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 413,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 434,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 455,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 476,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 497,
+        "amountCents": 311694,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C006",
+    "label": "Accumulator 006",
+    "age": 35,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 26,
+    "sophisticated": true,
+    "initialCashCents": 18533100,
+    "drawdownTolerance": 0.3,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 4,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 25,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 46,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 67,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 88,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 109,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 130,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 151,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 172,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 193,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 214,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 235,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 256,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 277,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 298,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 319,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 340,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 361,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 382,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 403,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 424,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 445,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 466,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 487,
+        "amountCents": 155837,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": [
+      {
+        "day": 149,
+        "type": "ADD_EXCLUSION",
+        "tag": "sector"
+      },
+      {
+        "day": 337,
+        "type": "ADD_EXCLUSION",
+        "tag": "fossil"
+      }
+    ]
+  },
+  {
+    "id": "C007",
+    "label": "Accumulator 007",
+    "age": 30,
+    "accountType": "RETIREMENT",
+    "riskScore": 4,
+    "horizonYears": 28,
+    "sophisticated": false,
+    "initialCashCents": 25008400,
+    "drawdownTolerance": 0.37,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 4,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 25,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 46,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 67,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 88,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 109,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 130,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 151,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 172,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 193,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 214,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 235,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 256,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 277,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 298,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 319,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 340,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 361,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 382,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 403,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 424,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 445,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 466,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 487,
+        "amountCents": 238711,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C008",
+    "label": "Retiree 008",
+    "age": 79,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 2,
+    "sophisticated": false,
+    "initialCashCents": 21330300,
+    "drawdownTolerance": 0.12,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 5,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 26,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 47,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 68,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 89,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 110,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 131,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 152,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 173,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 194,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 215,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 236,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 257,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 278,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 299,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 320,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 341,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 362,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 383,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 404,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 425,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 446,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 467,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 488,
+        "amountCents": 97105,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C009",
+    "label": "Mid-career 009",
+    "age": 51,
+    "accountType": "TAXABLE",
+    "riskScore": 4,
+    "horizonYears": 10,
+    "sophisticated": true,
+    "initialCashCents": 130218500,
+    "drawdownTolerance": 0.28,
+    "exclusions": {
+      "tags": [
+        "crypto"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 8,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 29,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 50,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 71,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 92,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 113,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 134,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 155,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 176,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 197,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 218,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 239,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 260,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 281,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 302,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 323,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 344,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 365,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 386,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 407,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 428,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 449,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 470,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 491,
+        "amountCents": 2215768,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C010",
+    "label": "Mid-career 010",
+    "age": 43,
+    "accountType": "RETIREMENT",
+    "riskScore": 3,
+    "horizonYears": 14,
+    "sophisticated": false,
+    "initialCashCents": 80458400,
+    "drawdownTolerance": 0.19,
+    "exclusions": {
+      "tags": [
+        "crypto"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 18,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 39,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 60,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 81,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 102,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 123,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 144,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 165,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 186,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 207,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 228,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 249,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 270,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 291,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 312,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 333,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 354,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 375,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 396,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 417,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 438,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 459,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 480,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 501,
+        "amountCents": 1566909,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C011",
+    "label": "Accumulator 011",
+    "age": 31,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 22,
+    "sophisticated": true,
+    "initialCashCents": 6682700,
+    "drawdownTolerance": 0.27,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 1,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 22,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 43,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 64,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 85,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 106,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 127,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 148,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 169,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 190,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 211,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 232,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 253,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 274,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 295,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 316,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 337,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 358,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 379,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 400,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 421,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 442,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 463,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 484,
+        "amountCents": 70771,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C012",
+    "label": "Retiree 012",
+    "age": 75,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 5,
+    "sophisticated": true,
+    "initialCashCents": 171505700,
+    "drawdownTolerance": 0.07,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 3,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 24,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 45,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 66,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 87,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 108,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 129,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 150,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 171,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 192,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 213,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 234,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 255,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 276,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 297,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 318,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 339,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 360,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 381,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 402,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 423,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 444,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 465,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 486,
+        "amountCents": 790032,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C013",
+    "label": "Pre-retiree 013",
+    "age": 59,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 9,
+    "sophisticated": false,
+    "initialCashCents": 120997600,
+    "drawdownTolerance": 0.19,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C014",
+    "label": "Heavily-restricted 014",
+    "age": 82,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 3,
+    "sophisticated": false,
+    "initialCashCents": 133603600,
+    "drawdownTolerance": 0.08,
+    "exclusions": {
+      "tags": [
+        "fossil",
+        "crypto",
+        "complex",
+        "sector",
+        "property",
+        "esg",
+        "illiquid"
+      ],
+      "assetIds": [
+        "EQ-US",
+        "EQ-INTL",
+        "EQ-EM",
+        "GOLD",
+        "HY",
+        "IG",
+        "UST-L"
+      ]
+    },
+    "cashflows": [
+      {
+        "day": 2,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 23,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 44,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 65,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 86,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 107,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 128,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 149,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 170,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 191,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 212,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 233,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 254,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 275,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 296,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 317,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 338,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 359,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 380,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 401,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 422,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 443,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 464,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 485,
+        "amountCents": 612108,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C015",
+    "label": "Retiree 015",
+    "age": 72,
+    "accountType": "RETIREMENT",
+    "riskScore": 1,
+    "horizonYears": 11,
+    "sophisticated": false,
+    "initialCashCents": 235490000,
+    "drawdownTolerance": 0.08,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 16,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 37,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 58,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 79,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 100,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 121,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 142,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 163,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 184,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 205,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 226,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 247,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 268,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 289,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 310,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 331,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 352,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 373,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 394,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 415,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 436,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 457,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 478,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 499,
+        "amountCents": 898419,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C016",
+    "label": "Pre-retiree 016",
+    "age": 59,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 9,
+    "sophisticated": false,
+    "initialCashCents": 137773900,
+    "drawdownTolerance": 0.14,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": [
+      {
+        "day": 317,
+        "type": "RISK_CHANGE",
+        "riskScore": 2,
+        "reason": "Retirement"
+      }
+    ]
+  },
+  {
+    "id": "C017",
+    "label": "Accumulator 017",
+    "age": 32,
+    "accountType": "TAXABLE",
+    "riskScore": 4,
+    "horizonYears": 21,
+    "sophisticated": false,
+    "initialCashCents": 5853300,
+    "drawdownTolerance": 0.3,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 7,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 28,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 49,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 70,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 91,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 112,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 133,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 154,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 175,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 196,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 217,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 238,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 259,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 280,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 301,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 322,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 343,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 364,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 385,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 406,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 427,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 448,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 469,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 490,
+        "amountCents": 110676,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C018",
+    "label": "Micro account 018",
+    "age": 86,
+    "accountType": "RETIREMENT",
+    "riskScore": 1,
+    "horizonYears": 11,
+    "sophisticated": false,
+    "initialCashCents": 236300,
+    "drawdownTolerance": 0.07,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C019",
+    "label": "Retiree 019",
+    "age": 73,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 12,
+    "sophisticated": true,
+    "initialCashCents": 230894600,
+    "drawdownTolerance": 0.1,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 11,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 32,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 53,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 74,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 95,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 116,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 137,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 158,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 179,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 200,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 221,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 242,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 263,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 284,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 305,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 326,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 347,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 368,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 389,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 410,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 431,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 452,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 473,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 494,
+        "amountCents": 1119495,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C020",
+    "label": "Retiree 020",
+    "age": 68,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 2,
+    "sophisticated": true,
+    "initialCashCents": 99424600,
+    "drawdownTolerance": 0.1,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 17,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 38,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 59,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 80,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 101,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 122,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 143,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 164,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 185,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 206,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 227,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 248,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 269,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 290,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 311,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 332,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 353,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 374,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 395,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 416,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 437,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 458,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 479,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 500,
+        "amountCents": 275991,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": [
+      {
+        "day": 200,
+        "type": "KYC_EXPIRED"
+      },
+      {
+        "day": 210,
+        "type": "KYC_RENEWED"
+      }
+    ]
+  },
+  {
+    "id": "C021",
+    "label": "Accumulator 021",
+    "age": 27,
+    "accountType": "RETIREMENT",
+    "riskScore": 5,
+    "horizonYears": 29,
+    "sophisticated": false,
+    "initialCashCents": 23214300,
+    "drawdownTolerance": 0.32,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 16,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 37,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 58,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 79,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 100,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 121,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 142,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 163,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 184,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 205,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 226,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 247,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 268,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 289,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 310,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 331,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 352,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 373,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 394,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 415,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 436,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 457,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 478,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 499,
+        "amountCents": 239279,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C022",
+    "label": "Retiree 022",
+    "age": 77,
+    "accountType": "RETIREMENT",
+    "riskScore": 1,
+    "horizonYears": 5,
+    "sophisticated": false,
+    "initialCashCents": 155323900,
+    "drawdownTolerance": 0.11,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 4,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 25,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 46,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 67,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 88,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 109,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 130,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 151,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 172,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 193,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 214,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 235,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 256,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 277,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 298,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 319,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 340,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 361,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 382,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 403,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 424,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 445,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 466,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 487,
+        "amountCents": 435298,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C023",
+    "label": "Retiree 023",
+    "age": 81,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 2,
+    "sophisticated": false,
+    "initialCashCents": 227849100,
+    "drawdownTolerance": 0.13,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 8,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 29,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 50,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 71,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 92,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 113,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 134,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 155,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 176,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 197,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 218,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 239,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 260,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 281,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 302,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 323,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 344,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 365,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 386,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 407,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 428,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 449,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 470,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 491,
+        "amountCents": 969609,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": [
+      {
+        "day": 217,
+        "type": "KYC_EXPIRED"
+      },
+      {
+        "day": 237,
+        "type": "KYC_RENEWED"
+      }
+    ]
+  },
+  {
+    "id": "C024",
+    "label": "Retiree 024",
+    "age": 84,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 12,
+    "sophisticated": false,
+    "initialCashCents": 93201000,
+    "drawdownTolerance": 0.1,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 18,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 39,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 60,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 81,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 102,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 123,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 144,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 165,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 186,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 207,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 228,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 249,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 270,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 291,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 312,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 333,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 354,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 375,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 396,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 417,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 438,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 459,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 480,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 501,
+        "amountCents": 264693,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C025",
+    "label": "Mid-career 025",
+    "age": 49,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 16,
+    "sophisticated": true,
+    "initialCashCents": 17958700,
+    "drawdownTolerance": 0.21,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 5,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 26,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 47,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 68,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 89,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 110,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 131,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 152,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 173,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 194,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 215,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 236,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 257,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 278,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 299,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 320,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 341,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 362,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 383,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 404,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 425,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 446,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 467,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 488,
+        "amountCents": 212464,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C026",
+    "label": "Mid-career 026",
+    "age": 48,
+    "accountType": "RETIREMENT",
+    "riskScore": 4,
+    "horizonYears": 12,
+    "sophisticated": false,
+    "initialCashCents": 84192600,
+    "drawdownTolerance": 0.27,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 20,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 41,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 62,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 83,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 104,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 125,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 146,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 167,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 188,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 209,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 230,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 251,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 272,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 293,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 314,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 335,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 356,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 377,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 398,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 419,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 440,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 461,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 482,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 503,
+        "amountCents": 425867,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C027",
+    "label": "Pre-retiree 027",
+    "age": 55,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 9,
+    "sophisticated": false,
+    "initialCashCents": 241173700,
+    "drawdownTolerance": 0.17,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C028",
+    "label": "Accumulator 028",
+    "age": 27,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 29,
+    "sophisticated": true,
+    "initialCashCents": 17586600,
+    "drawdownTolerance": 0.31,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 2,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 23,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 44,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 65,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 86,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 107,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 128,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 149,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 170,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 191,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 212,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 233,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 254,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 275,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 296,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 317,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 338,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 359,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 380,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 401,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 422,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 443,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 464,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 485,
+        "amountCents": 233377,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C029",
+    "label": "Mid-career 029",
+    "age": 50,
+    "accountType": "TAXABLE",
+    "riskScore": 4,
+    "horizonYears": 17,
+    "sophisticated": false,
+    "initialCashCents": 175112600,
+    "drawdownTolerance": 0.18,
+    "exclusions": {
+      "tags": [
+        "crypto"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 1,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 22,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 43,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 64,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 85,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 106,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 127,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 148,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 169,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 190,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 211,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 232,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 253,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 274,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 295,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 316,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 337,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 358,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 379,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 400,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 421,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 442,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 463,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 484,
+        "amountCents": 3185865,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C030",
+    "label": "Retiree 030",
+    "age": 88,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 4,
+    "sophisticated": false,
+    "initialCashCents": 330693300,
+    "drawdownTolerance": 0.14,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 17,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 38,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 59,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 80,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 101,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 122,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 143,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 164,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 185,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 206,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 227,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 248,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 269,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 290,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 311,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 324,
+        "amountCents": 111594774,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 332,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 353,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 374,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 395,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 416,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 437,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 458,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 479,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 500,
+        "amountCents": 1137606,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C031",
+    "label": "Accumulator 031",
+    "age": 24,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 24,
+    "sophisticated": false,
+    "initialCashCents": 1990300,
+    "drawdownTolerance": 0.27,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 14,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 35,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 56,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 77,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 98,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 119,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 140,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 161,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 182,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 203,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 224,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 245,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 266,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 287,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 308,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 329,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 350,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 371,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 392,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 413,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 434,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 455,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 476,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 497,
+        "amountCents": 26761,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": [
+      {
+        "day": 363,
+        "type": "RISK_CHANGE",
+        "riskScore": 4,
+        "reason": "Inheritance, longer horizon"
+      }
+    ]
+  },
+  {
+    "id": "C032",
+    "label": "Retiree 032",
+    "age": 66,
+    "accountType": "RETIREMENT",
+    "riskScore": 1,
+    "horizonYears": 3,
+    "sophisticated": false,
+    "initialCashCents": 77771700,
+    "drawdownTolerance": 0.14,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 4,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 25,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 46,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 67,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 88,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 109,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 130,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 151,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 172,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 193,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 214,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 235,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 256,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 277,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 298,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 319,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 340,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 361,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 382,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 403,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 424,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 445,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 466,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 487,
+        "amountCents": 230324,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C033",
+    "label": "HNW Aggressive 033",
+    "age": 52,
+    "accountType": "TAXABLE",
+    "riskScore": 5,
+    "horizonYears": 11,
+    "sophisticated": false,
+    "initialCashCents": 341459400,
+    "drawdownTolerance": 0.4,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": [
+      {
+        "day": 196,
+        "type": "KYC_EXPIRED"
+      },
+      {
+        "day": 245,
+        "type": "KYC_RENEWED"
+      }
+    ]
+  },
+  {
+    "id": "C034",
+    "label": "Retiree 034",
+    "age": 81,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 4,
+    "sophisticated": false,
+    "initialCashCents": 169176600,
+    "drawdownTolerance": 0.12,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 17,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 38,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 59,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 80,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 101,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 122,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 143,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 164,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 185,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 206,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 227,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 248,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 269,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 290,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 311,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 332,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 353,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 374,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 395,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 416,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 437,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 458,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 479,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 500,
+        "amountCents": 683585,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C035",
+    "label": "Retiree 035",
+    "age": 74,
+    "accountType": "TAXABLE",
+    "riskScore": 1,
+    "horizonYears": 4,
+    "sophisticated": false,
+    "initialCashCents": 239474100,
+    "drawdownTolerance": 0.14,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 1,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 22,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 43,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 64,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 85,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 106,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 127,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 148,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 169,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 190,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 211,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 232,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 253,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 274,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 295,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 316,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 337,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 358,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 379,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 400,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 421,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 442,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 463,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 484,
+        "amountCents": 1116154,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C036",
+    "label": "Pre-retiree 036",
+    "age": 63,
+    "accountType": "RETIREMENT",
+    "riskScore": 3,
+    "horizonYears": 10,
+    "sophisticated": false,
+    "initialCashCents": 141798000,
+    "drawdownTolerance": 0.19,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": [
+      {
+        "day": 276,
+        "type": "RISK_CHANGE",
+        "riskScore": 2,
+        "reason": "Retirement"
+      }
+    ]
+  },
+  {
+    "id": "C037",
+    "label": "Mid-career 037",
+    "age": 44,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 17,
+    "sophisticated": false,
+    "initialCashCents": 163993800,
+    "drawdownTolerance": 0.26,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 14,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 35,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 56,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 77,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 98,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 119,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 140,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 161,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 182,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 203,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 224,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 245,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 266,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 287,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 308,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 329,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 350,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 371,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 392,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 413,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 434,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 455,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 476,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 497,
+        "amountCents": 2851586,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C038",
+    "label": "Mid-career 038",
+    "age": 55,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 10,
+    "sophisticated": false,
+    "initialCashCents": 195607100,
+    "drawdownTolerance": 0.2,
+    "exclusions": {
+      "tags": [
+        "crypto"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 14,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 35,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 56,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 77,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 98,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 119,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 140,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 161,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 182,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 203,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 224,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 245,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 266,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 287,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 308,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 329,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 350,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 371,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 392,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 413,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 434,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 455,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 476,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 497,
+        "amountCents": 3842409,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C039",
+    "label": "Mid-career 039",
+    "age": 50,
+    "accountType": "TAXABLE",
+    "riskScore": 2,
+    "horizonYears": 15,
+    "sophisticated": false,
+    "initialCashCents": 105769500,
+    "drawdownTolerance": 0.15,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 16,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 37,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 58,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 79,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 100,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 121,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 142,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 163,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 184,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 205,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 226,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 247,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 268,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 289,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 310,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 331,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 352,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 373,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 394,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 415,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 436,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 457,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 478,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 499,
+        "amountCents": 1213063,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C040",
+    "label": "HNW Aggressive 040",
+    "age": 51,
+    "accountType": "TAXABLE",
+    "riskScore": 4,
+    "horizonYears": 14,
+    "sophisticated": true,
+    "initialCashCents": 596364300,
+    "drawdownTolerance": 0.37,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C041",
+    "label": "Mid-career 041",
+    "age": 43,
+    "accountType": "TAXABLE",
+    "riskScore": 4,
+    "horizonYears": 14,
+    "sophisticated": true,
+    "initialCashCents": 48347200,
+    "drawdownTolerance": 0.2,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 7,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 28,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 49,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 70,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 91,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 112,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 133,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 154,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 175,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 196,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 217,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 238,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 259,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 280,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 301,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 322,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 343,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 364,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 385,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 406,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 427,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 448,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 469,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 490,
+        "amountCents": 385179,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C042",
+    "label": "HNW Aggressive 042",
+    "age": 45,
+    "accountType": "TRUST",
+    "riskScore": 4,
+    "horizonYears": 25,
+    "sophisticated": true,
+    "initialCashCents": 386374900,
+    "drawdownTolerance": 0.36,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C043",
+    "label": "Accumulator 043",
+    "age": 24,
+    "accountType": "RETIREMENT",
+    "riskScore": 5,
+    "horizonYears": 20,
+    "sophisticated": false,
+    "initialCashCents": 955100,
+    "drawdownTolerance": 0.21,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 8,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 29,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 50,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 71,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 92,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 113,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 134,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 155,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 176,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 197,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 218,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 239,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 260,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 281,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 302,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 323,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 344,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 365,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 386,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 407,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 428,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 449,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 470,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 491,
+        "amountCents": 16281,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C044",
+    "label": "Accumulator 044",
+    "age": 33,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 19,
+    "sophisticated": true,
+    "initialCashCents": 39103800,
+    "drawdownTolerance": 0.32,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 17,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 38,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 59,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 80,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 101,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 122,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 143,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 164,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 185,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 206,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 227,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 248,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 269,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 290,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 311,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 332,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 353,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 374,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 395,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 416,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 437,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 458,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 479,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 500,
+        "amountCents": 561134,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": [
+      {
+        "day": 151,
+        "type": "HORIZON_CHANGE",
+        "horizonYears": 1
+      }
+    ]
+  },
+  {
+    "id": "C045",
+    "label": "HNW Aggressive 045",
+    "age": 43,
+    "accountType": "TRUST",
+    "riskScore": 5,
+    "horizonYears": 18,
+    "sophisticated": true,
+    "initialCashCents": 1723885100,
+    "drawdownTolerance": 0.4,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  },
+  {
+    "id": "C046",
+    "label": "Accumulator 046",
+    "age": 38,
+    "accountType": "RETIREMENT",
+    "riskScore": 5,
+    "horizonYears": 27,
+    "sophisticated": false,
+    "initialCashCents": 949100,
+    "drawdownTolerance": 0.39,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 1,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 22,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 43,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 64,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 85,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 106,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 127,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 148,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 169,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 190,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 211,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 232,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 253,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 274,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 295,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 316,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 337,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 358,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 379,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 400,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 421,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 442,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 463,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 484,
+        "amountCents": 10000,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C047",
+    "label": "Depleting 047",
+    "age": 44,
+    "accountType": "RETIREMENT",
+    "riskScore": 2,
+    "horizonYears": 14,
+    "sophisticated": true,
+    "initialCashCents": 10663200,
+    "drawdownTolerance": 0.29,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 1,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 22,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 43,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 64,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 85,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 106,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 127,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 148,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 169,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 190,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 211,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 232,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 253,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 274,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 295,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 316,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 337,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 358,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 379,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 400,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 421,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 442,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 463,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 484,
+        "amountCents": 533160,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C048",
+    "label": "Accumulator 048",
+    "age": 28,
+    "accountType": "RETIREMENT",
+    "riskScore": 3,
+    "horizonYears": 29,
+    "sophisticated": false,
+    "initialCashCents": 14282500,
+    "drawdownTolerance": 0.35,
+    "exclusions": {
+      "tags": [],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 17,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 38,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 59,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 80,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 101,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 122,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 143,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 164,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 185,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 206,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 227,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 248,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 269,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 290,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 311,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 332,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 353,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 374,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 395,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 416,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 437,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 458,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 479,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      },
+      {
+        "day": 500,
+        "amountCents": 82145,
+        "kind": "CONTRIBUTION"
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "C049",
+    "label": "Retiree 049",
+    "age": 67,
+    "accountType": "TAXABLE",
+    "riskScore": 5,
+    "horizonYears": 11,
+    "sophisticated": true,
+    "initialCashCents": 305490700,
+    "drawdownTolerance": 0.1,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [
+      {
+        "day": 3,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 24,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 45,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 66,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 87,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 108,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 129,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 150,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 171,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 192,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 213,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 234,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 255,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 276,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 297,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 318,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 339,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 360,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 381,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 402,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 423,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 444,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 465,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      },
+      {
+        "day": 486,
+        "amountCents": 1435088,
+        "kind": "WITHDRAWAL"
+      }
+    ],
+    "events": [
+      {
+        "day": 347,
+        "type": "RISK_CHANGE",
+        "riskScore": 1,
+        "reason": "Health event: capital preservation"
+      }
+    ]
+  },
+  {
+    "id": "C050",
+    "label": "Pre-retiree 050",
+    "age": 56,
+    "accountType": "TAXABLE",
+    "riskScore": 3,
+    "horizonYears": 10,
+    "sophisticated": false,
+    "initialCashCents": 53928200,
+    "drawdownTolerance": 0.15,
+    "exclusions": {
+      "tags": [
+        "fossil"
+      ],
+      "assetIds": []
+    },
+    "cashflows": [],
+    "events": []
+  }
+]

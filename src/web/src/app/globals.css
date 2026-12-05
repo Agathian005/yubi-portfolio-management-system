@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import "./shadcn-tailwind.css";
+/* Archivo, latin subset with its width axis (62% to 125%): one family, set wide for headings and narrow for figures. */
+@import "@fontsource-variable/archivo/wdth.css";
+
+/*
+ * The ledger theme.
+ *
+ * The desk's world is the account ledger and the compliance file, so the page is
+ * cool ledger paper with dark green-black ink, one ledger blue for anything you
+ * can act on, and red kept for breaches. Every pair below was measured:
+ *   ink on paper 15:1, graphite on sheet 6.3:1, ledger blue on sheet 8:1,
+ *   audit red on sheet 6.6:1, caution ink on sheet 5.9:1, status icons ≥ 3.5:1.
+ * Chart series are the validated light categorical steps (CVD ΔE ≥ 11.8 on
+ * adjacent pairs); four sit under 3:1 on white, so every chart carries a legend
+ * or a table.
+ */
+:root {
+  color-scheme: light;
+
+  --paper: #f2f4f1;
+  --sheet: #ffffff;
+  --ink: #15211d;
+  --graphite: #56635d;
+  --rule: #d3dad5;
+  --wash: #e8ece9;
+  --ledger-blue: #1d4e9e;
+  --audit-red: #b42318;
+
+  /* shadcn roles, mapped onto the palette above. */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--sheet);
+  --card-foreground: var(--ink);
+  --popover: var(--sheet);
+  --popover-foreground: var(--ink);
+  --primary: var(--ledger-blue);
+  --primary-foreground: #ffffff;
+  --secondary: var(--wash);
+  --secondary-foreground: var(--ink);
+  --muted: var(--wash);
+  --muted-foreground: var(--graphite);
+  --accent: var(--wash);
+  --accent-foreground: var(--ink);
+  --destructive: var(--audit-red);
+  --border: var(--rule);
+  --input: #b9c3bd;
+  --ring: var(--ledger-blue);
+  --radius: 0.5rem;
+
+  /* Categorical series, assigned in this order and never cycled. */
+  --chart-1: #257de0;
+  --chart-2: #f47230;
+  --chart-3: #00b894;
+  --chart-4: #f2a600;
+  --chart-5: #ee7fac;
+
+  /* Status: reserved for state, always shown with an icon and a word. Good and
+     warning are the palette's hues stepped darker so icons clear 3:1 on paper. */
+  --status-good: #0a8a1e;
+  --status-warning: #b07400;
+  --status-critical: var(--audit-red);
+  /* The readable form of "warning" when it has to be text, not an icon. */
+  --caution-ink: #8a5a00;
+
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-sans);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  /* One keyboard focus ring everywhere: ledger blue, 8:1 on the sheet. */
+  :focus-visible {
+    outline: 2px solid var(--ledger-blue);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0s !important;
+      animation-duration: 0s !important;
+    }
+  }
+}
+
+/* Headings run wide and heavy; this is where the page's personality lives. */
+.display {
+  font-stretch: 118%;
+  font-weight: 720;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+}
+
+/* Figures: slightly narrow, with tabular digits so columns of numbers line up. */
+.num {
+  font-stretch: 92%;
+  font-variant-numeric: tabular-nums;
+}

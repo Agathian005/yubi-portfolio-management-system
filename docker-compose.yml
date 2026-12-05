@@ -1,0 +1,21 @@
+name: autopilot
+
+services:
+  api:
+    build: { context: ., target: api }
+    image: autopilot-api:local
+    environment:
+      PORT: "3001"
+      SEED: ${SEED:-42}
+      STRESS: ${STRESS:-1}
+      ADVERSARIAL: ${ADVERSARIAL:-0}
+    ports: ["3001:3001"]
+
+  web:
+    build: { context: ., target: web, args: { RELEASE: "${RELEASE:-local}" } }
+    image: autopilot-web:local
+    environment:
+      API_URL: http://api:3001
+    ports: ["3000:3000"]
+    depends_on:
+      api: { condition: service_healthy }

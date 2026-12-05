@@ -1,0 +1,336 @@
+{
+  "assets": [
+    {
+      "id": "UST-S",
+      "name": "Short Treasury",
+      "assetClass": "GOV_BOND",
+      "riskRating": 1,
+      "tags": [],
+      "initialPrice": 343.65,
+      "advDollars": 3539342145,
+      "halfSpreadBps": 1,
+      "drift": 0.020053570223972205,
+      "idioVol": 0.006216724887862802,
+      "loadings": {
+        "RATES": 0.24981820432585664
+      }
+    },
+    {
+      "id": "UST-L",
+      "name": "Long Treasury",
+      "assetClass": "GOV_BOND",
+      "riskRating": 2,
+      "tags": [],
+      "initialPrice": 344.5,
+      "advDollars": 2934365665,
+      "halfSpreadBps": 1,
+      "drift": 0.035833550693932924,
+      "idioVol": 0.012152001241687686,
+      "loadings": {
+        "RATES": 1.0186313932924531
+      }
+    },
+    {
+      "id": "IG",
+      "name": "Investment-Grade Credit",
+      "assetClass": "CORP_BOND",
+      "riskRating": 2,
+      "tags": [],
+      "initialPrice": 189.86,
+      "advDollars": 1154479136,
+      "halfSpreadBps": 2,
+      "drift": 0.05044621507404372,
+      "idioVol": 0.012768808487802744,
+      "loadings": {
+        "RATES": 0.6746723870420828,
+        "CREDIT": 0.427982415468432,
+        "EQUITY": 0.04372528406442143
+      }
+    },
+    {
+      "id": "HY",
+      "name": "High-Yield Credit",
+      "assetClass": "HY_BOND",
+      "riskRating": 3,
+      "tags": [],
+      "initialPrice": 207.61,
+      "advDollars": 442830342,
+      "halfSpreadBps": 4,
+      "drift": 0.07231353556737304,
+      "idioVol": 0.019843788385391234,
+      "loadings": {
+        "CREDIT": 0.9642490677302703,
+        "EQUITY": 0.28148454214096996,
+        "RATES": 0.1567972102377098
+      }
+    },
+    {
+      "id": "PCRED",
+      "name": "Private Credit Interval Fund",
+      "assetClass": "CORP_BOND",
+      "riskRating": 3,
+      "tags": [
+        "illiquid"
+      ],
+      "initialPrice": 374.88,
+      "advDollars": 5211903,
+      "halfSpreadBps": 25,
+      "drift": 0.05679589001229034,
+      "idioVol": 0.02937155880499631,
+      "loadings": {
+        "CREDIT": 0.6767423006589524,
+        "EQUITY": 0.09340958131942899
+      }
+    },
+    {
+      "id": "EQ-US",
+      "name": "US Large Cap",
+      "assetClass": "EQUITY_DEV",
+      "riskRating": 3,
+      "tags": [],
+      "initialPrice": 83.44,
+      "advDollars": 21471011396,
+      "halfSpreadBps": 1,
+      "drift": 0.10271409422159196,
+      "idioVol": 0.031248853032477195,
+      "loadings": {
+        "EQUITY": 0.9635218237759545
+      }
+    },
+    {
+      "id": "EQ-INTL",
+      "name": "Developed ex-US",
+      "assetClass": "EQUITY_DEV",
+      "riskRating": 3,
+      "tags": [],
+      "initialPrice": 105.82,
+      "advDollars": 2116068077,
+      "halfSpreadBps": 2,
+      "drift": 0.08685553193790838,
+      "idioVol": 0.05294545959681273,
+      "loadings": {
+        "EQUITY": 0.8170681746932678,
+        "EM": 0.16748057428398166
+      }
+    },
+    {
+      "id": "EQ-ESG",
+      "name": "ESG Leaders",
+      "assetClass": "EQUITY_DEV",
+      "riskRating": 3,
+      "tags": [
+        "esg"
+      ],
+      "initialPrice": 321.65,
+      "advDollars": 812371903,
+      "halfSpreadBps": 2,
+      "drift": 0.09302200496196747,
+      "idioVol": 0.036718765411525967,
+      "loadings": {
+        "EQUITY": 1.0672313075978308
+      }
+    },
+    {
+      "id": "EQ-TECH",
+      "name": "Technology Sector",
+      "assetClass": "EQUITY_DEV",
+      "riskRating": 4,
+      "tags": [
+        "sector"
+      ],
+      "initialPrice": 37.59,
+      "advDollars": 4534107675,
+      "halfSpreadBps": 1,
+      "drift": 0.1348794304160401,
+      "idioVol": 0.10350231358408929,
+      "loadings": {
+        "EQUITY": 1.4146253294311462
+      }
+    },
+    {
+      "id": "EQ-NRG",
+      "name": "Energy Sector",
+      "assetClass": "EQUITY_DEV",
+      "riskRating": 4,
+      "tags": [
+        "sector",
+        "fossil"
+      ],
+      "initialPrice": 161.17,
+      "advDollars": 1600925767,
+      "halfSpreadBps": 2,
+      "drift": 0.09843325286870822,
+      "idioVol": 0.12561674789339305,
+      "loadings": {
+        "EQUITY": 0.7744473514892161,
+        "COMMODITY": 0.6680260386876761
+      }
+    },
+    {
+      "id": "EQ-EM",
+      "name": "Emerging Markets",
+      "assetClass": "EQUITY_EM",
+      "riskRating": 4,
+      "tags": [],
+      "initialPrice": 108.38,
+      "advDollars": 1490172443,
+      "halfSpreadBps": 3,
+      "drift": 0.1142039114353247,
+      "idioVol": 0.06803528389893472,
+      "loadings": {
+        "EQUITY": 0.7421680071786977,
+        "EM": 1.0069376720581202
+      }
+    },
+    {
+      "id": "REIT",
+      "name": "Listed Real Estate",
+      "assetClass": "REAL_ESTATE",
+      "riskRating": 3,
+      "tags": [
+        "property"
+      ],
+      "initialPrice": 39.53,
+      "advDollars": 1405312871,
+      "halfSpreadBps": 2,
+      "drift": 0.07058858013479039,
+      "idioVol": 0.06444261889904737,
+      "loadings": {
+        "EQUITY": 0.6904627101495862,
+        "RATES": 0.3944931420590729
+      }
+    },
+    {
+      "id": "GOLD",
+      "name": "Gold",
+      "assetClass": "COMMODITY",
+      "riskRating": 3,
+      "tags": [],
+      "initialPrice": 390.95,
+      "advDollars": 2562511718,
+      "halfSpreadBps": 2,
+      "drift": 0.050486839779187,
+      "idioVol": 0.11200238930992784,
+      "loadings": {
+        "COMMODITY": 0.2500210881873499,
+        "RATES": 0.35813262226060033
+      }
+    },
+    {
+      "id": "OIL",
+      "name": "Crude Oil",
+      "assetClass": "COMMODITY",
+      "riskRating": 4,
+      "tags": [
+        "fossil"
+      ],
+      "initialPrice": 124.82,
+      "advDollars": 588835815,
+      "halfSpreadBps": 4,
+      "drift": 0.017895459195133297,
+      "idioVol": 0.1387764120893553,
+      "loadings": {
+        "COMMODITY": 1.0452497622929513
+      }
+    },
+    {
+      "id": "BTC",
+      "name": "Bitcoin Trust",
+      "assetClass": "ALTERNATIVE",
+      "riskRating": 5,
+      "tags": [
+        "crypto",
+        "complex"
+      ],
+      "initialPrice": 374.31,
+      "advDollars": 784054956,
+      "halfSpreadBps": 8,
+      "drift": 0.16413156396243722,
+      "idioVol": 0.19786032235249879,
+      "loadings": {
+        "CRYPTO": 1.0550101593602448,
+        "EQUITY": 0.3954713771503884
+      }
+    },
+    {
+      "id": "EQ-3X",
+      "name": "3x Leveraged US Equity",
+      "assetClass": "ALTERNATIVE",
+      "riskRating": 5,
+      "tags": [
+        "leveraged",
+        "complex"
+      ],
+      "initialPrice": 195.9,
+      "advDollars": 421756209,
+      "halfSpreadBps": 5,
+      "drift": -0.002942309458740055,
+      "idioVol": 0,
+      "loadings": {},
+      "leverage": {
+        "underlying": "EQ-US",
+        "multiple": 3,
+        "annualFee": 0.0095
+      }
+    }
+  ],
+  "cashYield": 0.0224,
+  "factorVols": {
+    "EQUITY": 0.15940821059513838,
+    "RATES": 0.05426603282801807,
+    "CREDIT": 0.05131567714270205,
+    "COMMODITY": 0.18704521167092025,
+    "EM": 0.134747541077435,
+    "CRYPTO": 0.4908316045068204
+  },
+  "factorCorr": [
+    [
+      1,
+      -0.19046859852969647,
+      0.5701150133274495,
+      0.22290466004051268,
+      0.20480759111233054,
+      0.1469348134007305
+    ],
+    [
+      -0.19046859852969647,
+      1,
+      -0.07633164254948498,
+      -0.0033427748829126247,
+      -0.15947390915825965,
+      0.05424100495874881
+    ],
+    [
+      0.5701150133274495,
+      -0.07633164254948498,
+      1,
+      0.22724065971560778,
+      0.2757366573438048,
+      0.09843153017573059
+    ],
+    [
+      0.22290466004051268,
+      -0.0033427748829126247,
+      0.22724065971560778,
+      1,
+      0.1961911534424871,
+      0.14633928942494095
+    ],
+    [
+      0.20480759111233054,
+      -0.15947390915825965,
+      0.2757366573438048,
+      0.1961911534424871,
+      1,
+      0.06545115560293198
+    ],
+    [
+      0.1469348134007305,
+      0.05424100495874881,
+      0.09843153017573059,
+      0.14633928942494095,
+      0.06545115560293198,
+      1
+    ]
+  ]
+}

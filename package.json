@@ -1,0 +1,27 @@
+{
+  "name": "pm-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.3.14",
+  "engines": {
+    "bun": "1.3.14"
+  },
+  "scripts": {
+    "sim": "bun run src/cli/run.ts",
+    "sim:adversarial": "bun run src/cli/run.ts --adversarial --stress 1.5",
+    "api": "bun run src/server/index.ts",
+    "bench": "bun run src/cli/bench.ts",
+    "gen:sample": "bun run src/cli/gen-sample.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "elysia": "1.4.32"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.14",
+    "fast-check": "4.11.0",
+    "typescript": "5.9.3"
+  }
+}
